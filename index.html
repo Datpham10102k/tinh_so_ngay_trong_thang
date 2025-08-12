@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính số ngày trong tháng</title>
+</head>
+<body>
+<h1>Tính số ngày trong tháng</h1>
+<input type="number" id="thang">
+<button onclick="songay()">Tính số ngày</button>
+<p id="result"></p>
+<script>
+    function songay() {
+        let thang =parseInt(document.getElementById("thang").value);
+        let ngay;
+switch (thang){
+    case 1:
+        case 3:
+            case 5:
+                case 7:
+                    case 8:
+                        case 10:
+                            case 12:
+                                ngay = 31;
+                                break;
+                                case 4:
+                                    case 6:
+                                        case 9:
+                                            case 11:
+                                                ngay = 30
+        break;
+    case 2:
+        document.getElementById("result").innerText = `Tháng 2 có 28 hoặc 29 ngày `;
+        return;
+}
+        document.getElementById("result").innerText = `Tháng ${thang} có ${ngay} ngày `;
+    }
+
+</script>
+</body>
+</html>
